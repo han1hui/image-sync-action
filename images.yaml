@@ -22,3 +22,5 @@
 #"debian:stable-slim": "registry.cn-shanghai.aliyuncs.com/xhui/debian:stable-slim"
 #"gradle:6.6.1-jdk11": "registry.cn-shanghai.aliyuncs.com/xhui/gradle:6.6.1-jdk11"
 #"pgsty/silo:RELEASE.2026-09-16T00-00-00Z": "registry.cn-shanghai.aliyuncs.com/vitacloud/silo:RELEASE.2026-09-16T00-00-00Z"
+"openresty/openresty:alpine-fat": "registry.cn-shanghai.aliyuncs.com/vitacloud/openresty:alpine-fat"
+"openresty/openresty:alpine": "registry.cn-shanghai.aliyuncs.com/vitacloud/openresty:alpine"
